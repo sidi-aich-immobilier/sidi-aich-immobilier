@@ -26,7 +26,42 @@
       <button class="lang-btn" id="langToggle" type="button">العربية</button>
     </div>
   </header>
+<div class="demande-bandeau">
+  <a href="demande.html" class="bouton-demande">
+    ✦ FAIRE UNE DEMANDE ✦
+  </a>
+</div>
 
+<style>
+.demande-bandeau {
+  text-align: center;
+  padding: 18px 10px;
+}
+
+.bouton-demande {
+  display: inline-block;
+  background: #c90016;
+  color: white;
+  padding: 17px 35px;
+  border-radius: 8px;
+  font-size: 19px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 18px rgba(201,0,22,.35);
+  animation: clignoter 1.2s infinite;
+}
+
+@keyframes clignoter {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .35; }
+}
+
+.bouton-demande:hover {
+  background: #20242b;
+  color: white;
+}
+</style>
   <main>
     <section class="hero" id="accueil">
       <div class="hero-image" role="img" aria-label="Immeuble résidentiel"></div>
