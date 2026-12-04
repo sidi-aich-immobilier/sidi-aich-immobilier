@@ -123,7 +123,7 @@ document.getElementById('total').value=fmt(total);document.getElementById('net')
 ids.forEach(id=>document.getElementById(id).addEventListener('input',calc));document.getElementById('date').value=new Date().toISOString().slice(0,10);document.getElementById('reset').addEventListener('click',()=>{document.getElementById('purchase').value=0;document.getElementById('buyFee').value=0;document.getElementById('sellFee').value=0;document.getElementById('acq').value=0;document.getElementById('works').value=0;document.getElementById('holding').value=0;document.getElementById('resale').value=0;document.getElementById('resaleOther').value=0;document.getElementById('tax').value=0;calc()});calc();
 
 // FORMULAIRE : URL du déploiement Google Apps Script à renseigner après sa création.
-const GOOGLE_SHEETS_ENDPOINT = "A_REMPLACER_PAR_URL_GOOGLE_APPS_SCRIPT";
+const GOOGLE_SHEETS_ENDPOINT = "https://script.google.com/macros/s/AKfycbx3JwvITXp2XF9rl-3coactucKjKgruxUGmlMgg9607lE_UppXeoaxdkOskq1HiokKDRQ/exec";
 document.getElementById('contactForm').addEventListener('submit', async (event) => {
   event.preventDefault();
   const form = event.currentTarget;
